@@ -1,0 +1,6 @@
+{
+  "name": "PrestamosPro",
+  "description": "Sistema profesional de gestión de préstamos, cálculo de amortización, control de cuotas y reportes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
